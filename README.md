@@ -37,6 +37,7 @@
 - 🎯 Dart Programming
 - 🌐 Front-End Development
 - 🎨 Responsive Web Design
+- - 🤖 **Artificial Intelligence:** Machine Learning & Deep Learning
 
 ## 🛠️ Skills & Tools
 
