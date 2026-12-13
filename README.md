@@ -37,23 +37,23 @@
 - 🎯 Dart Programming
 - 🌐 Front-End Development
 - 🎨 Responsive Web Design
-- - 🤖 **Artificial Intelligence:** Machine Learning & Deep Learning
+- 🤖 **Artificial Intelligence:** Machine Learning & Deep Learning
 
 ## 🛠️ Skills & Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=flutter,dart,html,css,js,vscode,git,github,androidstudio">
+  <img src="https://skillicons.dev/icons?i=flutter,dart,html,css,js,vscode,git,github,androidstudio,python,pytorch,tensorflow">
 </p>
 
 ## 👨‍💻 Who Am I?
 
 ```javascript
 const AhmedElska = {
-    name: "Ahmed elska",
-    role: ["Flutter Developer", "Front-End Developer"],
-    languages: ["Dart", "JavaScript", "HTML", "CSS"],
-    tools: ["VS Code", "Git", "GitHub"],
-    goal: "Turning ideas into reality through code"
+  name: "Ahmed elska",
+  role: ["Flutter Developer", "Front-End Developer", "AI & ML Learner"],
+  languages: ["Dart", "Python", "JavaScript", "HTML", "CSS"],
+  tools: ["VS Code", "Git", "GitHub", "Machine Learning", "Deep Learning"],
+  goal: "Turning ideas into reality through code"
 };
 ```
 
@@ -63,7 +63,7 @@ const AhmedElska = {
 - 🌱 Improving my Front-End development skills.
 - 💡 Building real-world projects.
 - 🎯 Becoming a professional Software Developer.
-
+- 🤖 Learning and building projects in Machine Learning & Deep Learning.
 ## 📊 GitHub Statistics
 
 <p align="center">
